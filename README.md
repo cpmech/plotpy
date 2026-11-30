@@ -539,12 +539,12 @@ references and reports which ones are **identical**, **different**, or **missing
 
 It offers two comparison modes:
 
-1. **Text mode** (default) — normalises both SVGs before comparing: it removes the
+1. **Text mode** (default) — normalizes both SVGs before comparing: it removes the
    `<!DOCTYPE>`, XML comments, and the `<metadata>` block (which holds a timestamp
    and the Matplotlib version), masks Matplotlib's random clip-path/marker/image
    identifiers, and rounds floating-point numbers (`--decimals`). This catches
    real content differences while ignoring Matplotlib noise.
-2. **Raster mode** (`--raster`) — rasterises both SVGs to PNG at the same pixel
+2. **Raster mode** (`--raster`) — rasterizes both SVGs to PNG at the same pixel
    width (using `rsvg-convert`, `inkscape`, or ImageMagick, whichever is
    installed) and compares pixels. It reports the mean absolute error, the
    percentage of differing pixels, and the maximum delta; this is tolerant to

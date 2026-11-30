@@ -39,7 +39,7 @@ fn test_legend_1() -> Result<(), StrError> {
     let mut plot = Plot::new();
     plot.add(&curve1);
     plot.add(&curve2);
-    plot.add(&legend); // must be after a (labelled) curve
+    plot.add(&legend); // must be after a (labeled) curve
 
     // save figure
     let path = Path::new(OUT_DIR).join("integ_legend_1.svg");
@@ -81,7 +81,7 @@ fn test_legend_2() -> Result<(), StrError> {
     let mut plot = Plot::new();
     plot.add(&curve1);
     plot.add(&curve2);
-    plot.add(&legend); // must be after a (labelled) curve
+    plot.add(&legend); // must be after a (labeled) curve
 
     // save figure
     let path = Path::new(OUT_DIR).join("integ_legend_2.svg");

@@ -1,7 +1,7 @@
 use super::{generate_list, GraphMaker};
 use std::fmt::Write;
 
-/// Generates a Legend from all labelled graph entities in the current axes
+/// Generates a Legend from all labeled graph entities in the current axes
 ///
 /// The legend automatically collects labels from preceding entities (e.g., curves with
 /// [`set_label`](crate::Curve::set_label)). It can be placed inside or outside
@@ -101,7 +101,7 @@ impl Legend {
 
     /// Draws the legend, collecting labels from all preceding graph entities
     ///
-    /// Call this after adding all labelled curves/surfaces/etc. to the plot buffer.
+    /// Call this after adding all labeled curves/surfaces/etc. to the plot buffer.
     /// The legend only appears if at least one entity has a label set.
     pub fn draw(&mut self) {
         let opt = self.options();

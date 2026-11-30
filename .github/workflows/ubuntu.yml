@@ -3,6 +3,12 @@ name: Ubuntu
 on: [pull_request]
 
 jobs:
+  spelling:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: American English
+        run: bash zscripts/check-american-english.bash .
   ubuntu:
     runs-on: ubuntu-24.04
 
